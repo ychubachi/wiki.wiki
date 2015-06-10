@@ -1,4 +1,4 @@
 enPiT関連
 
 - [[https://github.com/ychubachi/enpit]]
-- [[https://github.com/orgs/aiit-enpit/dashboard][Dashboard]]
+- [[https://github.com/orgs/aiit-enpit/dashboard][AIIT enPiT Dashboard]]
