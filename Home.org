@@ -3,6 +3,7 @@ Welcome to the wiki wiki!
 - [[http://ychubachi.github.io/][org-page]]
 - [[enPiT]]
 - [[https://github.com/ychubachi/framework_development][フレームワーク開発特論]]
+- [[https://github.com/ychubachi/enpit][コラボレイティブ開発特論（旧ビジネスアプリケーション演習）]]
 
 External links:
 
