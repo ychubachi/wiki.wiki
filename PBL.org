@@ -1,3 +1,8 @@
 * コミュニケーションツール
 - Google Hangout
 - Slag
+* GitHubの活用
+- Pull request
+- GitHub flow
+* Travis CIの活用
+- GitHubのREADMEにバッチ
