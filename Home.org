@@ -9,3 +9,6 @@ Welcome to the wiki wiki!
 External links:
 
 - [[http://qiita.com/ychubachi@github][ychubachi@github - Qiita]]
+
+研究会発表
+- [[https://github.com/ychubachi/JSiSE_2015][ychubachi/JSiSE_2015]]
