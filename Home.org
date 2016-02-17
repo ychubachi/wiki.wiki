@@ -11,4 +11,4 @@ External links:
 - [[http://qiita.com/ychubachi@github][ychubachi@github - Qiita]]
 
 研究会発表
-- 中鉢欣秀: 「アジャイル開発の本質理解とグローバル人材育成のための PBL 教育」, pp.191-192, [[http://www.jsise.org/taikai/2015/program/][一般社団法人 教育システム情報学会第40回全国大会]], ([[https://github.com/ychubachi/JSiSE_2015][GitHub]])
+- 中鉢欣秀: 「アジャイル開発の本質理解とグローバル人材育成のための PBL 教育」, pp.191-192, [[http://www.jsise.org/taikai/2015/program/][一般社団法人 教育システム情報学会第40回全国大会]], 2015-09-02, ([[https://github.com/ychubachi/JSiSE_2015][GitHub]])
