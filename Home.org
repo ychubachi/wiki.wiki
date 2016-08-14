@@ -5,6 +5,7 @@ Welcome to the wiki wiki!
 - [[https://github.com/ychubachi/framework_development][フレームワーク開発特論]]
 - [[https://github.com/ychubachi/enpit][コラボレイティブ開発特論（旧ビジネスアプリケーション演習）]]
 - [[PBL]]
+- [[https://github.com/ychubachi/enpit-2016-tsukuba_github ychubachi/enpit-2016-tsukuba_github][2016年度筑波大学で行うGitHubの演習の資料]]
 
 External links:
 
