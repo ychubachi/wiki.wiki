@@ -1,3 +1,7 @@
+##
+- 2017 enPiT2 夏合宿のスクラムゲーム
+https://github.com/ychubachi/github_scrum_game
+
 ** はじめに
 このページには授業資料などがまとめてあります．
 
