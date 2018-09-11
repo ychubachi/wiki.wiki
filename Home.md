@@ -2,6 +2,8 @@
 ### 2018年度
 - [Git/GitHub演習](https://github.com/ychubachi/github_practice)
 - [AIIT コラボレイティブ開発特論](https://github.com/ychubachi/collaborative_development)
+- [アジャイル開発概論](https://www.fisdom.org/F00000033)
+
 ### 2017年度
 - [2017 enPiT2 夏合宿のスクラムゲーム](https://github.com/ychubachi/github_scrum_game)
 
