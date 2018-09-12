@@ -1,8 +1,8 @@
 ## 授業資料
-### 2018年度
+### 教科書・教材
 - https://github.com/ychubachi/github_practice[Git/GitHub演習]
-- [AIIT コラボレイティブ開発特論](https://github.com/ychubachi/collaborative_development)
-- [アジャイル開発概論](https://www.fisdom.org/F00000033)
+- https://github.com/ychubachi/collaborative_development[AIIT コラボレイティブ開発特論]
+- https://www.fisdom.org/F00000033[アジャイル開発概論]
 
 ### 2017年度
 - [2017 enPiT2 夏合宿のスクラムゲーム](https://github.com/ychubachi/github_scrum_game)
