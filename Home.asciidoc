@@ -1,4 +1,4 @@
-## 授業資料
+== 授業資料
 ### 教科書・教材
 - https://github.com/ychubachi/github_practice[Git/GitHub演習]
 - https://github.com/ychubachi/collaborative_development[コラボレイティブ開発特論]
